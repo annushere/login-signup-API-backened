@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\models\\dtos\\authenticatedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\models\\dtos\\authenticatedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\data\\migrations\\20250616184448_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\data\\migrations\\20250616184448_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\data\\migrations\\20250616184448_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\data\\migrations\\20250616184448_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|c:\\users\\hi\\source\\repos\\login_signupapi\\login_signupapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A867FC42-1610-4F20-AFA9-0FEC7BF2DF41}|login_signupAPI\\login_signupAPI.csproj|solutionrelative:login_signupapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Program.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Program.cs",
+              "RelativeToolTip": "login_signupAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T18:12:40.918Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\services\\AuthService.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\services\\AuthService.cs",
+              "RelativeToolTip": "login_signupAPI\\services\\AuthService.cs",
+              "ViewState": "AgIAADEAAABAxszMzAwrwAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T19:08:57.438Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\services\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\services\\ITokenService.cs",
+              "RelativeToolTip": "login_signupAPI\\services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T19:05:58.364Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "login_signupAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\appsettings.json",
+              "RelativeToolTip": "login_signupAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-16T18:10:35.864Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "login_signupAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABsAAACAmZmZmZkpwF8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T18:18:25.679Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\services\\IAuthService.cs",
+              "RelativeToolTip": "login_signupAPI\\services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T19:07:59.637Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\services\\TokenService.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\services\\TokenService.cs",
+              "RelativeToolTip": "login_signupAPI\\services\\TokenService.cs",
+              "ViewState": "AgIAAA0AAACAZWZmZmYowCEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T19:06:43.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "login_signupAPI\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T19:02:22.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "login_signupAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T18:03:48.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterModel.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Models\\RegisterModel.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Models\\RegisterModel.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Models\\RegisterModel.cs",
+              "RelativeToolTip": "login_signupAPI\\Models\\RegisterModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T18:08:39.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Models\\LoginModel.cs",
+              "RelativeToolTip": "login_signupAPI\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAMAAAAAZmZmZmYGwAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T18:09:48.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\SeedData.cs",
+              "RelativeToolTip": "login_signupAPI\\Data\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T21:16:25.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthenticatedResponse.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Models\\DTOs\\AuthenticatedResponse.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Models\\DTOs\\AuthenticatedResponse.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Models\\DTOs\\AuthenticatedResponse.cs",
+              "RelativeToolTip": "login_signupAPI\\Models\\DTOs\\AuthenticatedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T19:21:25.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "login_signupAPI\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAHsAAAAAaGZmZuYcwAcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T19:03:11.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20250616184448_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\Migrations\\20250616184448_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Data\\Migrations\\20250616184448_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\Migrations\\20250616184448_InitialCreate.Designer.cs",
+              "RelativeToolTip": "login_signupAPI\\Data\\Migrations\\20250616184448_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAA0AAAAAyDIzMzMLwBcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T19:13:21.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250616184448_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\Migrations\\20250616184448_InitialCreate.cs",
+              "RelativeDocumentMoniker": "login_signupAPI\\Data\\Migrations\\20250616184448_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Data\\Migrations\\20250616184448_InitialCreate.cs",
+              "RelativeToolTip": "login_signupAPI\\Data\\Migrations\\20250616184448_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T18:44:49.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "login_signupAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HI\\source\\repos\\login_signupAPI\\login_signupAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "login_signupAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-17T18:24:41.975Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
